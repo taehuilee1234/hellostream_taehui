@@ -1,9 +1,5 @@
-
 import streamlit as st
-st.header('st.button')
 
-if st.button('Say hello'): 
-st.write('Why hello there')
-
-else:
-st.write('Goodbye')
+if __name__ == '__main__':
+    st.write("Why hello there")
+    st.write("이태희")
